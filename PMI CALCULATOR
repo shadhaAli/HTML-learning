@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+</head>
+<body>
+    <h2> BMI Calculator</h2>
+
+    Weight (KG):
+    <input type="number" id="w"><br><br>
+
+    Height (CM):
+    <input type="number" id="h"><br><br>
+
+    <button onclick="bmi()">Calculate</button>
+     
+    <p id="r"></p>
+
+
+    <script>
+        function bmi() {
+        let w = document.getElementById("w").value;
+        
+        let h = document.getElementById("h").value / 100;
+
+        let result = w / (h*h);
+
+        document.getElementById("r").innerHTML =
+        "BMI = " + result.toFixed(2); 
+    }
+    </script>
+</body>
+</html>
